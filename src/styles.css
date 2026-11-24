@@ -8,6 +8,18 @@
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
+@import "@fontsource/ibm-plex-sans-arabic/arabic-400.css";
+@import "@fontsource/ibm-plex-sans-arabic/latin-400.css";
+@import "@fontsource/ibm-plex-sans-arabic/arabic-500.css";
+@import "@fontsource/ibm-plex-sans-arabic/latin-500.css";
+@import "@fontsource/ibm-plex-sans-arabic/arabic-600.css";
+@import "@fontsource/ibm-plex-sans-arabic/latin-600.css";
+@import "@fontsource/ibm-plex-sans-arabic/arabic-700.css";
+@import "@fontsource/ibm-plex-sans-arabic/latin-700.css";
+@import "@fontsource/readex-pro/arabic-500.css";
+@import "@fontsource/readex-pro/latin-500.css";
+@import "@fontsource/readex-pro/arabic-700.css";
+@import "@fontsource/readex-pro/latin-700.css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -70,42 +82,70 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+  --color-navy: var(--navy);
+  --color-navy-foreground: var(--navy-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-primary-glow: var(--primary-glow);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-surface: var(--surface);
+  --font-sans: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-display: "Readex Pro", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --shadow-card: var(--shadow-card-value);
+  --shadow-elevated: var(--shadow-elevated-value);
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
+  --radius: 0.875rem;
+  --background: oklch(0.985 0.004 250);
+  --surface: oklch(1 0 0);
+  --foreground: oklch(0.26 0.06 262);
+  --navy: oklch(0.24 0.075 263);
+  --navy-foreground: oklch(0.98 0.005 250);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
+  --card-foreground: oklch(0.26 0.06 262);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.129 0.042 264.695);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
-  --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
-  --accent-foreground: oklch(0.208 0.042 265.755);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.984 0.003 247.858);
-  --sidebar-foreground: oklch(0.129 0.042 264.695);
-  --sidebar-primary: oklch(0.208 0.042 265.755);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.968 0.007 247.896);
-  --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
-  --sidebar-border: oklch(0.929 0.013 255.508);
-  --sidebar-ring: oklch(0.704 0.04 256.788);
+  --popover-foreground: oklch(0.26 0.06 262);
+  --primary: oklch(0.53 0.19 259);
+  --primary-foreground: oklch(0.99 0.003 250);
+  --primary-glow: oklch(0.66 0.15 245);
+  --primary-soft: oklch(0.955 0.025 255);
+  --secondary: oklch(0.965 0.008 255);
+  --secondary-foreground: oklch(0.3 0.06 262);
+  --muted: oklch(0.967 0.006 255);
+  --muted-foreground: oklch(0.52 0.03 260);
+  --accent: oklch(0.955 0.025 255);
+  --accent-foreground: oklch(0.38 0.14 260);
+  --destructive: oklch(0.58 0.22 27);
+  --destructive-foreground: oklch(0.99 0 0);
+  --success: oklch(0.56 0.13 160);
+  --success-soft: oklch(0.96 0.035 160);
+  --warning: oklch(0.62 0.14 65);
+  --warning-soft: oklch(0.97 0.04 85);
+  --border: oklch(0.915 0.012 255);
+  --input: oklch(0.89 0.014 255);
+  --ring: oklch(0.53 0.19 259);
+  --chart-1: oklch(0.53 0.19 259);
+  --chart-2: oklch(0.66 0.15 245);
+  --chart-3: oklch(0.32 0.08 262);
+  --chart-4: oklch(0.75 0.1 230);
+  --chart-5: oklch(0.6 0.05 260);
+  --sidebar: oklch(0.985 0.004 250);
+  --sidebar-foreground: oklch(0.26 0.06 262);
+  --sidebar-primary: oklch(0.53 0.19 259);
+  --sidebar-primary-foreground: oklch(0.99 0.003 250);
+  --sidebar-accent: oklch(0.955 0.025 255);
+  --sidebar-accent-foreground: oklch(0.38 0.14 260);
+  --sidebar-border: oklch(0.915 0.012 255);
+  --sidebar-ring: oklch(0.53 0.19 259);
+  --gradient-hero: radial-gradient(1200px 500px at 85% -10%, oklch(0.93 0.05 255 / 0.9), transparent 60%),
+    radial-gradient(900px 400px at 0% 0%, oklch(0.95 0.03 230 / 0.8), transparent 60%);
+  --gradient-navy: linear-gradient(150deg, oklch(0.22 0.08 264), oklch(0.3 0.12 260) 55%, oklch(0.45 0.17 257));
+  --gradient-primary: linear-gradient(135deg, var(--primary), var(--primary-glow));
+  --shadow-card-value: 0 1px 2px oklch(0.26 0.06 262 / 0.04), 0 8px 24px -12px oklch(0.26 0.06 262 / 0.12);
+  --shadow-elevated-value: 0 20px 50px -20px oklch(0.4 0.15 260 / 0.35);
 }
 
 .dark {
@@ -151,5 +191,65 @@
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+@utility bg-hero {
+  background-image: var(--gradient-hero);
+}
+
+@utility bg-navy-gradient {
+  background-image: var(--gradient-navy);
+}
+
+@utility bg-primary-gradient {
+  background-image: var(--gradient-primary);
+}
+
+/* ---------- Report pages (A4 at 96dpi) ---------- */
+.report-page {
+  width: 794px;
+  height: 1122px;
+  background: var(--surface);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  letter-spacing: 0;
+  position: relative;
+  overflow: hidden;
+  direction: rtl;
+}
+
+.print-root {
+  position: fixed;
+  top: 0;
+  left: -30000px;
+  pointer-events: none;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  html,
+  body {
+    background: var(--surface) !important;
+  }
+  .print-root {
+    position: static;
+    left: auto;
+  }
+  .print-root .report-page {
+    width: 210mm;
+    height: 296.6mm;
+    break-after: page;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 }
